@@ -32,7 +32,15 @@ There is no CLI build, lint, or test setup in the repo. Work happens through the
 
 **Assets:** art, audio, prefabs, UI, and settings are grouped under `Assets/_3DStealthGame/` (Art, Audio, Prefabs, Settings, UI, Tutorial_Demo). Materials for floors and VFX are plain `.mat` files shared across scenes.
 
+**Input handling:** is done via the new input system, i.e. `UnityEngine.InputSystem` namespace and inputMapping assets.
+- Prefer using events over polling when working with 
+  Unit's input system.
+
+
 ## Notes
 
 - `Assets/Documentation/claude.md` is an almost empty stub. This file supersedes it; it can be removed or merged in.
 - Unity-generated files (`Library/`, `Temp/`, `Logs/`, `UserSettings/`) are not source. Scene and asset edits show up as YAML diffs in `.unity`, `.mat`, and `.meta` files, so do not reformat those by hand.
+
+@CODE_STYLE.md
+
