@@ -54,9 +54,7 @@ public partial class WalkAction : Action{
         WalkState.Value = EWalkState.Walking;
         Direction.Value = input;
         Vector3 flatDirection = new Vector3(input.x, 0f, input.y).normalized;
-        Quaternion targetRotation = Quaternion.LookRotation(flatDirection);
-        GameObject.transform.rotation = Quaternion.RotateTowards(
-            GameObject.transform.rotation, targetRotation, SpinSpeed.Value * Time.deltaTime);
+        GameObject.transform.Rotate(SpinSpeed.Value * Time.deltaTime * flatDirection);
         PlayerController.Move(Speed.Value * Time.deltaTime * flatDirection);
         
         return Status.Running;

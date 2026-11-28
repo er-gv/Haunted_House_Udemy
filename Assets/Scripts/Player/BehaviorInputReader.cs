@@ -15,10 +15,9 @@ namespace Scripts.Player
         }
 
         private void OnDisable(){
-            if(moveAction != null){
-                moveAction.performed -= OnMovePerformed;
-                moveAction.canceled -= OnMoveCanceled;
-            }
+            if(moveAction == null) return;
+            moveAction.performed -= OnMovePerformed;
+            moveAction.canceled -= OnMoveCanceled;
         }
 
         public void OnMovePerformed(InputAction.CallbackContext context){

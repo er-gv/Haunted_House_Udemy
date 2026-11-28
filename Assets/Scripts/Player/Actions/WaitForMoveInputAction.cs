@@ -31,9 +31,7 @@ public partial class WaitForMoveInputAction : Action{
 
     protected override Status OnStart(){
         status = Status.Running;
-        if(inputReader == null || animator == null){
-            return Status.Failure;
-        }
+        if(inputReader == null || animator == null) return Status.Failure;
         animator.SetBool(IsWalkingHash, false);
         return Status.Running;
     }
@@ -41,12 +39,10 @@ public partial class WaitForMoveInputAction : Action{
     protected override Status OnUpdate(){
 
         Debug.Log($"WaitForMoveInputAction OnUpdate: MoveDirection = {inputReader.MoveDirection}");
-        if(inputReader.MoveDirection != Vector2.zero){
-
-            status = Status.Success;
-            animator.SetBool(IsWalkingHash, true);
-            WalkState.Value = EWalkState.Walking;
-        }
+        if(inputReader.MoveDirection == Vector2.zero) return Status.Running;
+        status = Status.Success;
+        animator.SetBool(IsWalkingHash, true);
+        WalkState.Value = EWalkState.Walking;
         return Status.Running;
     }
 

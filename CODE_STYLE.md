@@ -26,7 +26,8 @@
 `}}// class Enemy, namespace xx.yy`
 
 )
-
+- Prefer guard clauses over nested conditionals. Prefer placing 
+  return without braces on the same line as the guarding if.
 - Prefer foreach over for whenever possible.
 - Prefer to define properties as public with private 
   setters.
@@ -37,3 +38,6 @@
 - Prefer to use Hash ID's when working with animator parameters. Store those ID's in a read-only private field.
 - Prefer calling GetComponent inside Awake and OnSetup methods. Fallow the GetComponent call with a non null assertion and
   log a LogError message if the assertion fails.
+
+- Prefer `UnityAction` over `Action`, including for event types; always use the `event` keyword.
+- Every event gets a static `Raise<EventName>()` invoker method; handlers are named `On<EventName>`.
