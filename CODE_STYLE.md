@@ -1,8 +1,8 @@
 # Code Styles and Quality
 
-- Every C# file under `Assets/<subfolder>` gets a namespace matching its directory relative to `<subfolder>`.
-(e.g. `Assets/Scripts/Player/Combat` → `namespace Scripts.Player.Combat`).
-(e.g. `Assets/Behaviors/Combat` → `namespace Behaviors.Combat`).
+- All of the code for this project is nested under `namespace erezg.hauntedHouse`. This is the root namespace.
+(e.g. `Assets/Scripts/erezg.hauntedHouse/Player/Actions/` → `erezg.hauntedHouse.Player.Actions`).
+
 - Unless specified otherwise, assume every component is an empty class. Do not add methods, properties or fields.
 - Ignore any code inside the `_3DStealthGame` folder for any guidance on code formatting, quality and practices.
 

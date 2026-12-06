@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__tripo__tripo_get_model_task",
+      "Bash(timeout 40 bash -c 'sleep 30')",
+      "mcp__tripo__tripo_get_model_task_progress",
+      "mcp__blender__execute_blender_code",
+      "mcp__blender__get_objects_summary",
+      "mcp__blender__jump_to_view3d_object_by_name"
+    ]
+  }
+}

@@ -1,7 +1,12 @@
 {
   "permissions": {
     "allow": [
-      "mcp__unity-mcp"
+      "mcp__unity-mcp",
+      "mcp__blender__get_objects_summary",
+      "mcp__blender__get_blendfile_summary_datablocks",
+      "mcp__blender__execute_blender_code",
+      "mcp__flow__flow_status",
+      "mcp__flow__flow_generate"
     ]
   }
 }

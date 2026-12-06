@@ -34,7 +34,7 @@ MonoBehaviour:
   - rid: 7349727656637104217
   - rid: 7349727656637104387
   - rid: 7349727656637104402
-  m_VersionTimestamp: 639306101631689885
+  m_VersionTimestamp: 639314438544285831
   m_SerializedVersion: 3
   m_DebugInfo: {fileID: -9193326944492973542}
   m_RuntimeGraph: {fileID: 4201914467775265581}
@@ -68,7 +68,7 @@ MonoBehaviour:
     IsPlaceholder: 0
   - Name: WaitForMoveInput
     Story: Waits for player movement
-    RuntimeTypeString: Scripts.Player.Actions.WaitForMoveInputAction, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    RuntimeTypeString: erezg.hauntedHouse.Player.Actions.WaitForMoveInputAction, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
     RuntimeTypeID:
       m_Value0: 5651378667375450389
       m_Value1: 3144986511952506914
@@ -79,13 +79,13 @@ MonoBehaviour:
       Tooltip: 
     - Name: WalkState
       Type:
-        m_SerializableType: Scripts.Player.EWalkState, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        m_SerializableType: erezg.hauntedHouse.Player.Actions.EWalkState, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       Tooltip: 
     NamedChildren: []
     IsPlaceholder: 0
   - Name: Walk
     Story: 'Player turn to [Direction] at [SpinSpeed] then moves forward as [Speed]'
-    RuntimeTypeString: Scripts.Player.Actions.WalkAction, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    RuntimeTypeString: erezg.hauntedHouse.Player.Actions.WalkAction, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
     RuntimeTypeID:
       m_Value0: 2058429175183244809
       m_Value1: 6058666023635334327
@@ -102,17 +102,9 @@ MonoBehaviour:
       Type:
         m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       Tooltip: 
-    - Name: PlayerController
-      Type:
-        m_SerializableType: UnityEngine.CharacterController, UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-      Tooltip: 
-    - Name: Animation
-      Type:
-        m_SerializableType: UnityEngine.AnimationClip, UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-      Tooltip: 
     - Name: WalkState
       Type:
-        m_SerializableType: Scripts.Player.EWalkState, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        m_SerializableType: erezg.hauntedHouse.Player.Actions.EWalkState, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       Tooltip: 
     NamedChildren: []
     IsPlaceholder: 0
@@ -126,8 +118,8 @@ MonoBehaviour:
   m_HasMissingTypeInManagedRef: 0
   m_EnumDependencyCache:
     Entries:
-    - EnumTypeId: Scripts.Player.EWalkState, Assembly-CSharp
-      SignatureHash: 7801eaaa9b6d824189237ed8307f566c
+    - EnumTypeId: erezg.hauntedHouse.Player.Actions.EWalkState, Assembly-CSharp
+      SignatureHash: e93b502207cbc7d80e0d3cf85d9989ca
   references:
     version: 2
     RefIds:
@@ -327,7 +319,7 @@ MonoBehaviour:
         Name: 
         m_Value: 0
     - rid: 7349727656637104264
-      type: {class: 'TypedVariableModel`1[[Scripts.Player.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      type: {class: 'TypedVariableModel`1[[erezg.hauntedHouse.Player.Actions.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
       data:
         ID:
           m_Value0: 7917998039358308998
@@ -341,13 +333,13 @@ MonoBehaviour:
       data:
         FieldName: ComparisonValue
         Type:
-          m_SerializableType: Scripts.Player.EWalkState, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          m_SerializableType: erezg.hauntedHouse.Player.Actions.EWalkState, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
         LocalValue:
           rid: 7349727656637104267
         LinkedVariable:
           rid: -2
     - rid: 7349727656637104266
-      type: {class: 'BlackboardVariable`1[[Scripts.Player.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      type: {class: 'BlackboardVariable`1[[erezg.hauntedHouse.Player.Actions.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:
           m_Value0: 0
@@ -355,7 +347,7 @@ MonoBehaviour:
         Name: 
         m_Value: 0
     - rid: 7349727656637104267
-      type: {class: 'BlackboardVariable`1[[Scripts.Player.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      type: {class: 'BlackboardVariable`1[[erezg.hauntedHouse.Player.Actions.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:
           m_Value0: 0
@@ -374,7 +366,7 @@ MonoBehaviour:
         - rid: 7349727656637104388
         - rid: 7349727656637104389
         NodeType:
-          m_SerializableType: Scripts.Player.Actions.WaitForMoveInputAction, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          m_SerializableType: erezg.hauntedHouse.Player.Actions.WaitForMoveInputAction, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
         NodeTypeID:
           m_Value0: 5651378667375450389
           m_Value1: 3144986511952506914
@@ -415,7 +407,7 @@ MonoBehaviour:
       data:
         FieldName: WalkState
         Type:
-          m_SerializableType: Scripts.Player.EWalkState, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          m_SerializableType: erezg.hauntedHouse.Player.Actions.EWalkState, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
         LocalValue:
           rid: 7349727656637104394
         LinkedVariable:
@@ -439,7 +431,7 @@ MonoBehaviour:
         m_IsShared: 0
         m_Value: {x: 0, y: 0}
     - rid: 7349727656637104394
-      type: {class: 'BlackboardVariable`1[[Scripts.Player.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      type: {class: 'BlackboardVariable`1[[erezg.hauntedHouse.Player.Actions.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:
           m_Value0: 0
@@ -458,7 +450,7 @@ MonoBehaviour:
         - rid: 7349727656637104403
         - rid: 7349727656637104404
         NodeType:
-          m_SerializableType: Scripts.Player.Actions.WalkAction, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          m_SerializableType: erezg.hauntedHouse.Player.Actions.WalkAction, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
         NodeTypeID:
           m_Value0: 2058429175183244809
           m_Value1: 6058666023635334327
@@ -466,8 +458,6 @@ MonoBehaviour:
         - rid: 7349727656637104405
         - rid: 7349727656637104406
         - rid: 7349727656637104407
-        - rid: 7349727656637104408
-        - rid: 7349727656637104409
         - rid: 7349727656637104410
     - rid: 7349727656637104403
       type: {class: PortModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
@@ -518,32 +508,12 @@ MonoBehaviour:
           rid: 7349727656637104414
         LinkedVariable:
           rid: 7349727656637104415
-    - rid: 7349727656637104408
-      type: {class: BehaviorGraphNodeModel/FieldModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
-      data:
-        FieldName: PlayerController
-        Type:
-          m_SerializableType: UnityEngine.CharacterController, UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-        LocalValue:
-          rid: 7349727656637104416
-        LinkedVariable:
-          rid: -2
-    - rid: 7349727656637104409
-      type: {class: BehaviorGraphNodeModel/FieldModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
-      data:
-        FieldName: Animation
-        Type:
-          m_SerializableType: UnityEngine.AnimationClip, UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-        LocalValue:
-          rid: 7349727656637104417
-        LinkedVariable:
-          rid: -2
     - rid: 7349727656637104410
       type: {class: BehaviorGraphNodeModel/FieldModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
         FieldName: WalkState
         Type:
-          m_SerializableType: Scripts.Player.EWalkState, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          m_SerializableType: erezg.hauntedHouse.Player.Actions.EWalkState, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
         LocalValue:
           rid: 7349727656637104418
         LinkedVariable:
@@ -592,24 +562,8 @@ MonoBehaviour:
         IsExposed: 1
         m_IsShared: 0
         m_Value: 2
-    - rid: 7349727656637104416
-      type: {class: 'BlackboardVariable`1[[UnityEngine.CharacterController, UnityEngine.PhysicsModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: {fileID: 0}
-    - rid: 7349727656637104417
-      type: {class: 'BlackboardVariable`1[[UnityEngine.AnimationClip, UnityEngine.AnimationModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: {fileID: 0}
     - rid: 7349727656637104418
-      type: {class: 'BlackboardVariable`1[[Scripts.Player.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      type: {class: 'BlackboardVariable`1[[erezg.hauntedHouse.Player.Actions.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:
           m_Value0: 0
@@ -676,7 +630,7 @@ MonoBehaviour:
         Name: SpinSpeed
         m_Value: 100
     - rid: 7349727656637104246
-      type: {class: 'BlackboardVariable`1[[Scripts.Player.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      type: {class: 'BlackboardVariable`1[[erezg.hauntedHouse.Player.Actions.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:
           m_Value0: 7917998039358308998
@@ -715,8 +669,8 @@ MonoBehaviour:
           rid: 7349727656637104170
         BlackboardGroupReferences: []
         Root:
-          rid: 7349727656637104812
-        m_VersionTimestamp: 639306101631689885
+          rid: 7349727895645323264
+        m_VersionTimestamp: 639314438544285831
     - rid: 7349727656637104170
       type: {class: BlackboardReference, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -732,84 +686,6 @@ MonoBehaviour:
         - rid: 7349727656637104816
         - rid: 7349727656637104817
         - rid: 7349727656637104818
-    - rid: 7349727656637104796
-      type: {class: 'BlackboardVariable`1[[Scripts.Player.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 0
-    - rid: 7349727656637104797
-      type: {class: 'BlackboardVariable`1[[UnityEngine.AnimationClip, UnityEngine.AnimationModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: {fileID: 0}
-    - rid: 7349727656637104798
-      type: {class: 'BlackboardVariable`1[[Scripts.Player.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 0
-    - rid: 7349727656637104799
-      type: {class: 'BlackboardVariable`1[[Unity.Behavior.ConditionOperator, Unity.Behavior]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 0
-    - rid: 7349727656637104800
-      type: {class: 'BlackboardVariable`1[[Scripts.Player.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 1
-    - rid: 7349727656637104812
-      type: {class: Start, ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        ID:
-          m_Value0: 5959410309133394759
-          m_Value1: 15043070946202189412
-        Graph:
-          rid: 7349727656637104169
-        m_Parent:
-          rid: -2
-        m_Child:
-          rid: 7349727656637104813
-        Repeat: 1
-        AllowMultipleRepeatsPerTick: 0
-    - rid: 7349727656637104813
-      type: {class: BranchingConditionComposite, ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        ID:
-          m_Value0: 14158914696323964485
-          m_Value1: 9887950985028577638
-        Graph:
-          rid: 7349727656637104169
-        m_Parent:
-          rid: 7349727656637104812
-        m_Children:
-        - rid: 7349727656637104819
-        - rid: 7349727656637104820
-        m_RegisteredObservers: []
-        m_Conditions:
-        - rid: 7349727656637104821
-        m_RequiresAllConditions: 1
-        True:
-          rid: 7349727656637104819
-        False:
-          rid: 7349727656637104820
-        m_CurrentChild:
-          rid: -2
-        m_ObserverType: 0
     - rid: 7349727656637104814
       type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -843,15 +719,53 @@ MonoBehaviour:
         Name: SpinSpeed
         m_Value: 100
     - rid: 7349727656637104818
-      type: {class: 'BlackboardVariable`1[[Scripts.Player.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      type: {class: 'BlackboardVariable`1[[erezg.hauntedHouse.Player.Actions.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:
           m_Value0: 7917998039358308998
           m_Value1: 16142500617484099358
         Name: EWalk
         m_Value: 0
-    - rid: 7349727656637104819
-      type: {class: WaitForMoveInputAction, ns: Scripts.Player.Actions, asm: Assembly-CSharp}
+    - rid: 7349727895645323264
+      type: {class: Start, ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        ID:
+          m_Value0: 5959410309133394759
+          m_Value1: 15043070946202189412
+        Graph:
+          rid: 7349727656637104169
+        m_Parent:
+          rid: -2
+        m_Child:
+          rid: 7349727895645323265
+        Repeat: 1
+        AllowMultipleRepeatsPerTick: 0
+    - rid: 7349727895645323265
+      type: {class: BranchingConditionComposite, ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        ID:
+          m_Value0: 14158914696323964485
+          m_Value1: 9887950985028577638
+        Graph:
+          rid: 7349727656637104169
+        m_Parent:
+          rid: 7349727895645323264
+        m_Children:
+        - rid: 7349727895645323266
+        - rid: 7349727895645323267
+        m_RegisteredObservers: []
+        m_Conditions:
+        - rid: 7349727895645323268
+        m_RequiresAllConditions: 1
+        True:
+          rid: 7349727895645323266
+        False:
+          rid: 7349727895645323267
+        m_CurrentChild:
+          rid: -2
+        m_ObserverType: 0
+    - rid: 7349727895645323266
+      type: {class: WaitForMoveInputAction, ns: erezg.hauntedHouse.Player.Actions, asm: Assembly-CSharp}
       data:
         ID:
           m_Value0: 6699383703289224776
@@ -859,13 +773,13 @@ MonoBehaviour:
         Graph:
           rid: 7349727656637104169
         m_Parent:
-          rid: 7349727656637104813
+          rid: 7349727895645323265
         Direction:
           rid: 7349727656637104815
         WalkState:
-          rid: 7349727656637104796
-    - rid: 7349727656637104820
-      type: {class: WalkAction, ns: Scripts.Player.Actions, asm: Assembly-CSharp}
+          rid: 7349727895645323269
+    - rid: 7349727895645323267
+      type: {class: WalkAction, ns: erezg.hauntedHouse.Player.Actions, asm: Assembly-CSharp}
       data:
         ID:
           m_Value0: 11617696880409099504
@@ -873,20 +787,16 @@ MonoBehaviour:
         Graph:
           rid: 7349727656637104169
         m_Parent:
-          rid: 7349727656637104813
+          rid: 7349727895645323265
         Direction:
           rid: 7349727656637104815
         SpinSpeed:
           rid: 7349727656637104817
         Speed:
           rid: 7349727656637104816
-        PlayerController:
-          rid: 7349727656637104822
-        Animation:
-          rid: 7349727656637104797
         WalkState:
-          rid: 7349727656637104798
-    - rid: 7349727656637104821
+          rid: 7349727895645323270
+    - rid: 7349727895645323268
       type: {class: VariableComparisonCondition, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         Graph:
@@ -894,17 +804,41 @@ MonoBehaviour:
         Variable:
           rid: 7349727656637104818
         Operator:
-          rid: 7349727656637104799
+          rid: 7349727895645323271
         ComparisonValue:
-          rid: 7349727656637104800
-    - rid: 7349727656637104822
-      type: {class: 'BlackboardVariable`1[[UnityEngine.CharacterController, UnityEngine.PhysicsModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+          rid: 7349727895645323272
+    - rid: 7349727895645323269
+      type: {class: 'BlackboardVariable`1[[erezg.hauntedHouse.Player.Actions.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:
           m_Value0: 0
           m_Value1: 0
         Name: 
-        m_Value: {fileID: 0}
+        m_Value: 0
+    - rid: 7349727895645323270
+      type: {class: 'BlackboardVariable`1[[erezg.hauntedHouse.Player.Actions.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 0
+    - rid: 7349727895645323271
+      type: {class: 'BlackboardVariable`1[[Unity.Behavior.ConditionOperator, Unity.Behavior]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 0
+    - rid: 7349727895645323272
+      type: {class: 'BlackboardVariable`1[[erezg.hauntedHouse.Player.Actions.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 1
 --- !u!114 &6871305151706523881
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -974,7 +908,7 @@ MonoBehaviour:
         m_IsShared: 0
         m_Value: 100
     - rid: 7349727656637104245
-      type: {class: 'TypedVariableModel`1[[Scripts.Player.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      type: {class: 'TypedVariableModel`1[[erezg.hauntedHouse.Player.Actions.EWalkState, Assembly-CSharp]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
       data:
         ID:
           m_Value0: 7917998039358308998
