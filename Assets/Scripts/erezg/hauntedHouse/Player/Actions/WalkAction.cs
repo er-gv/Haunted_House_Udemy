@@ -55,14 +55,11 @@ public partial class WalkAction : Action{
         Direction.Value = input;
         
         
-        Vector3 flatDirection = new Vector3(input.x, 0f, input.y).normalized;
-        Quaternion targetRotation = Quaternion.LookRotation(flatDirection);
-        GameObject.transform.rotation = Quaternion.RotateTowards(
-            GameObject.transform.rotation,
-            targetRotation,
-            SpinSpeed.Value * Time.deltaTime
-        );
-        PlayerController.Move(Speed.Value * Time.deltaTime * GameObject.transform.forward);
+        GameObject.transform.forward = Quaternion.AngleAxis(
+            input.x * SpinSpeed.Value * Time.deltaTime,
+            Vector3.up
+        ) * GameObject.transform.forward;
+        PlayerController.Move(Speed.Value * Time.deltaTime * GameObject.transform.forward *input.y);
         return Status.Running;
     }
 

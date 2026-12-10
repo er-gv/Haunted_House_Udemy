@@ -1,0 +1,45 @@
+.menuRegularButton {
+    -unity-font-style: bold;
+    background-image: url("project://database/Assets/_3DStealthGame/Art/Textures/UI/UIButton.png?fileID=2800000&guid=3921483cfbad6404dbef99bc420bfa15&type=3#UIButton");
+    -unity-font-definition: url("project://database/Assets/_3DStealthGame/Art/Fonts/Underdog-Regular.ttf?fileID=12800000&guid=631c4d05de2994134bae4af150a31b9f&type=3#Underdog-Regular");
+    background-color: rgba(255, 255, 255, 0);
+    -unity-text-align: middle-center;
+    align-self: center;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}
+
+.menuRegularButton:hover {
+    width: auto;
+    height: auto;
+    transition-duration: 0.1s;
+    scale: 1.05 1.05;
+}
+
+#StartButton {
+    width: 260px;
+    margin-bottom: 7px;
+    margin-top: 24px;
+    font-size: 33px;
+    color: rgb(76, 91, 61);
+    left: auto;
+    align-items: center;
+    justify-content: space-between;
+    border-left-color: rgb(255, 255, 255);
+    border-right-color: rgb(255, 255, 255);
+    border-top-color: rgb(255, 255, 255);
+    border-bottom-color: rgb(255, 255, 255);
+    height: 65px;
+}
+
+#ExitButton {
+    width: 200px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+    height: 55px;
+    font-size: 27px;
+    color: rgb(111, 44, 44);
+    justify-content: flex-start;
+}

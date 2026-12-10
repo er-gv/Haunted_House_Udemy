@@ -1,0 +1,37 @@
+#DialogueContainer{
+    position: absolute; 
+    left: 17px; 
+    right: 18px; 
+    bottom: 24px; 
+    padding: 16px; 
+    background-color: rgba(144, 238, 144, 0.176); 
+    border-radius: 8px; 
+    color: rgb(46, 139, 87); 
+    border-color: rgb(34, 139, 34); 
+    border-top-left-radius: 3px; 
+    border-top-right-radius: 3px; 
+    border-bottom-right-radius: 3px; 
+    border-bottom-left-radius: 3px; 
+    border-top-width: 3px; 
+    border-right-width: 3px; 
+    border-bottom-width: 3px; 
+    border-left-width: 3px;
+}
+
+.dialogLine {
+    -unity-font-definition: url("project://database/Assets/_3DStealthGame/Art/Fonts/Underdog-Regular.ttf?fileID=12800000&guid=631c4d05de2994134bae4af150a31b9f&type=3#Underdog-Regular");
+}
+
+#CharacterName {
+    font-size: 28px;
+    margin-bottom: 8px;
+    color: rgb(127, 255, 0);
+     -unity-text-align: middle-left;
+}
+
+#DialogueText {
+    font-size: 20px;
+    white-space: normal;
+    color: rgb(173, 255, 47); 
+    -unity-text-align: middle-left;
+}
