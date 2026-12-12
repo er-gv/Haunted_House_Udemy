@@ -37,8 +37,6 @@ public partial class WalkAction : Action{
             Debug.LogError("WalkAction: CharacterController component not found on GameObject.");
             return Status.Failure;
         }
-        Debug.Log($"WalkAction started running.");
-        Debug.Log($"WalkState is {WalkState.Value} ");
         return Status.Running;
     }
 
@@ -63,7 +61,4 @@ public partial class WalkAction : Action{
         return Status.Running;
     }
 
-    protected override void OnEnd() {
-        Debug.Log($"WalkState is {WalkState.Value} ");
-    }
 }}

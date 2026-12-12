@@ -6,7 +6,7 @@ namespace erezg.hauntedHouse.Puzzle
 [RequireComponent(typeof(Collider))]
 public class Key : MonoBehaviour {
     [SerializeField] private KeySO keyData;
-    private const string playerTag = "Player";
+    
     private Collider keyCollider;
 
     private void Awake(){
@@ -25,7 +25,7 @@ public class Key : MonoBehaviour {
     }
 
     private void OnTriggerEnter(Collider other){
-        if (!other.CompareTag(playerTag)) return;
+        if (!other.CompareTag(GameTags.Player)) return;
         keyCollider.enabled = false;
         GameEvents.RaiseUnlockDoor(keyData);
     }

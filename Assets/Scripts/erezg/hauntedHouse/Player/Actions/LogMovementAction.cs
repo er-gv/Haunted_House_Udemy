@@ -20,7 +20,4 @@ public partial class LogMovementAction : Action{
         return Status.Success;
     }
 
-    protected override void OnEnd() {
-        Debug.Log($"Player {Player.Value.name} is heading to {Direction.Value}");
-    }
 }}

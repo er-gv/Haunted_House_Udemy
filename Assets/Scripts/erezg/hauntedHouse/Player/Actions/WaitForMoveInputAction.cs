@@ -38,7 +38,6 @@ public partial class WaitForMoveInputAction : Action{
 
     protected override Status OnUpdate(){
 
-        Debug.Log($"WaitForMoveInputAction OnUpdate: MoveDirection = {inputReader.MoveDirection}");
         if(inputReader.MoveDirection == Vector2.zero) return Status.Running;
         status = Status.Success;
         animator.SetBool(IsWalkingHash, true);
@@ -46,7 +45,5 @@ public partial class WaitForMoveInputAction : Action{
         return Status.Running;
     }
 
-    protected override void OnEnd(){
-        Debug.Log($"WalkState is {WalkState.Value} ");
-    }
+    
 }}

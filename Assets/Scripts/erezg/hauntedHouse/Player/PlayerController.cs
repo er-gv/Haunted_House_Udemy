@@ -31,41 +31,17 @@ namespace erezg.hauntedHouse.Player
              //SetupFollowCamera();
         }
 
-        private void SetupFollowCamera(){
-            if (followCamera == null){
-                Debug.LogError($"PlayerController on {name} needs a CinemachineCamera assigned to followCamera.", this);
-                return;
-            }
-            cinemachineFollow = followCamera.GetComponent<CinemachineFollow>();
-            if (cinemachineFollow == null){
-                Debug.LogError($"PlayerController on {name}: followCamera needs a CinemachineFollow component.", this);
-                return;
-            }
-            hardLookAt = followCamera.GetComponent<CinemachineHardLookAt>();
-            if (hardLookAt == null){
-                Debug.LogError($"PlayerController on {name}: followCamera needs a CinemachineHardLookAt component.", this);
-                return;
-            }
-            // Top of the CharacterController, relative to the player's pivot, is the player's head height.
-            float headHeight = characterController.bounds.max.y - transform.position.y;
-            // Behind the player (local -Z) at head height, looking level at the player's head.
-            cinemachineFollow.FollowOffset = new Vector3(0f, 1, -1);
-            followCamera.Follow = transform;
-            followCamera.LookAt = transform;
-            hardLookAt.LookAtOffset = new Vector3(0f, 1, -1);
-           
-            // Offset is read in the player's local frame (yaw only), so the camera orbits to stay behind where the player faces.
-            cinemachineFollow.TrackerSettings.BindingMode = BindingMode.LockToTargetWithWorldUp;
-        }
 
        private void OnEnable(){
             GameEvents.PlayerCaught += OnPlayerCaught;
+            GameEvents.PlayerEscaped += OnPlayerEscaped;
             GameEvents.FadeInComplete += OnFadeInComplete;
             GameEvents.FadeScreenReset += OnFadeScreenReset;
         }
 
         private void OnDisable(){
             GameEvents.PlayerCaught -= OnPlayerCaught;
+            GameEvents.PlayerEscaped -= OnPlayerEscaped;
             GameEvents.FadeInComplete -= OnFadeInComplete;
             GameEvents.FadeScreenReset -= OnFadeScreenReset;
         }
@@ -80,9 +56,13 @@ namespace erezg.hauntedHouse.Player
 
         private void OnPlayerCaught(){
             behaviorInputReader.enabled = false;
-            characterController.enabled = false;
+            //characterController.enabled = false;
         }
 
+        private void OnPlayerEscaped(){
+            behaviorInputReader.enabled = false;
+            characterController.enabled = false;
+        }   
         private void OnFadeInComplete(){
             // CharacterController overrides direct transform writes while enabled, so disable it around the move.
             bool wasEnabled = characterController.enabled;
@@ -94,8 +74,8 @@ namespace erezg.hauntedHouse.Player
 
         public void Restart(){
             behaviorInputReader.enabled = true;
-            characterController.enabled = true;   
-            SetupFollowCamera();
+            characterController.enabled = true;
+            gameObject.transform.position = playerSpawnPosition;
         }
     }
 }

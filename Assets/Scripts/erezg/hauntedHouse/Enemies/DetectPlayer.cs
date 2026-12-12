@@ -5,7 +5,7 @@ namespace erezg.hauntedHouse.Enemies
     public class DetectPlayer : MonoBehaviour{
         private Collider fieldOfView;
         private Collider enemyCollider;
-        private const string playerTag = "Player";
+        
         private bool playerDetected;
 
         private void Awake(){
@@ -30,12 +30,12 @@ namespace erezg.hauntedHouse.Enemies
         }
 
         private void OnTriggerExit(Collider other){
-            if (!other.CompareTag(playerTag)) return;
+            if (!other.CompareTag(GameTags.Player)) return;
             playerDetected = false;
         }
 
         private void TryDetect(Collider other){
-            if (!other.CompareTag(playerTag)) return;
+            if (!other.CompareTag(GameTags.Player)) return;
             if (!HasLineOfSight(other)){
                 playerDetected = false;
                 return;
@@ -50,7 +50,7 @@ namespace erezg.hauntedHouse.Enemies
             Vector3 origin = enemyCollider.bounds.center;
             Vector3 targetPoint = target.bounds.center;
             bool hitSomething = Physics.Linecast(origin, targetPoint, out RaycastHit hit, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore);
-            bool visible = !hitSomething || hit.collider.CompareTag(playerTag);
+            bool visible = !hitSomething || hit.collider.CompareTag(GameTags.Player);
             Vector3 endPoint = hitSomething ? hit.point : targetPoint;
             Debug.DrawLine(origin, endPoint, visible ? Color.green : Color.red);
             return visible;
