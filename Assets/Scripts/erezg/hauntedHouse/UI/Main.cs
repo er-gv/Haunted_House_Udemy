@@ -6,9 +6,12 @@ using UnityEngine.UIElements;
 namespace erezg.hauntedHouse.UI
 {
     [RequireComponent(typeof(PanelRenderer))]
+    [RequireComponent(typeof(AudioSource))]
     public class Main : MonoBehaviour{
         [SerializeField] private float fadeDuration = 1f;
         [SerializeField] private float waitTime = 2f;
+
+        [SerializeField] private AudioSource audioSource;
 
         private PanelRenderer panelRenderer;
         private VisualElement endScreen;
@@ -18,9 +21,25 @@ namespace erezg.hauntedHouse.UI
         private Label speakerNameLabel;
         private Label dialogueTextLabel;
 
+        private Button quitButton;
+        private Button replayButton;
+        private Button nextLevelButton;
+
+
+        private AudioClip escapeClip;
+        private AudioClip caughtClip;
+    
 
         private void Awake() {
             Debug.Log("[MainUI] Awake called. Initializing UI components.");
+            
+            
+            audioSource = GetComponent<AudioSource>();
+            if (audioSource == null){
+                Debug.LogError($"Main on {name} needs an AudioSource component. Disabling component.", this);
+                enabled = false;
+                return;
+            }
             panelRenderer = GetComponent<PanelRenderer>();
             if (panelRenderer == null){
                 Debug.LogError($"Main on {name} needs a PanelRenderer component. Disabling component.", this);
@@ -28,6 +47,7 @@ namespace erezg.hauntedHouse.UI
                 return;
             }
             panelRenderer.RegisterUIReloadCallback(OnUIReload);
+
         }
 
         private void OnDestroy(){
@@ -67,6 +87,26 @@ namespace erezg.hauntedHouse.UI
                 enabled = false;
                 return;
             }
+
+            quitButton = root.Q<Button>("QuitButton");
+            if(quitButton == null){
+                Debug.LogError($"Main on {name} could not find the QuitButton in the UXML. Disabling component.", this);
+                enabled = false;
+                return;
+            }
+            replayButton = root.Q<Button>("ReplayButton");
+            if(replayButton == null){
+                Debug.LogError($"Main on {name} could not find the ReplayButton in the UXML. Disabling component.", this);
+                enabled = false;
+                return; 
+            }
+
+            nextLevelButton = root.Q<Button>("NextLevelButton");
+            if(nextLevelButton == null){
+                Debug.LogError($"Main on {name} could not find the NextLevelButton in the UXML. Disabling component.", this);
+                enabled = false;
+                return; 
+            }    
         }
 
         private void OnEnable(){
@@ -76,6 +116,12 @@ namespace erezg.hauntedHouse.UI
             GameEvents.ShowDialogue += OnShowDialogue;
             GameEvents.EnableDialogue += OnEnableDialogue;
             GameEvents.DisableDialogue += OnDisableDialogue;
+            caughtClip = Resources.Load<AudioClip>("Assets/Art/Audio/SFXLose.wav");
+            escapeClip = Resources.Load<AudioClip>("Assets/Art/Audio/SFXWin.wav");
+            replayButton.clicked += () => GameEvents.RaiseReplayLevel();
+            quitButton.clicked += () => QuitGame();
+            nextLevelButton.clicked += () => GameEvents.RaiseNextLevel();
+
         }
 
         private void OnDisable(){
@@ -84,6 +130,9 @@ namespace erezg.hauntedHouse.UI
             GameEvents.ShowDialogue -= OnShowDialogue;
             GameEvents.EnableDialogue -= OnEnableDialogue;
             GameEvents.DisableDialogue -= OnDisableDialogue;
+            audioSource.Stop();
+            Resources.UnloadAsset(caughtClip);
+            Resources.UnloadAsset(escapeClip);
         }
 
         private void OnEnableDialogue(string initialLine, string speakerName, Color textColor){
@@ -123,6 +172,14 @@ namespace erezg.hauntedHouse.UI
             dialogueTextLabel.text = dialogueLine;
         }
 
+        private void OnReplayLevel(){
+            Debug.Log("Main: ReplayLevel event received. Reloading the current level.");
+        }
+
+        private void OnNextLevel(){
+            Debug.Log("Main: NextLevel event received. Loading the next level.");
+        }
+    
         private void QuitGame(){
             #if UNITY_EDITOR
                 UnityEditor.EditorApplication.isPlaying = false;
@@ -132,6 +189,7 @@ namespace erezg.hauntedHouse.UI
         }
 
         private IEnumerator PlayerCaughtAnimation(){
+            audioSource.clip = caughtClip;
             yield return StartCoroutine(FadeElement(caughtScreen));
             caughtScreen.style.opacity = 0f;
             GameEvents.RaiseFadeScreenReset();
@@ -141,6 +199,7 @@ namespace erezg.hauntedHouse.UI
         private IEnumerator PlayerEscapedAnimation(){
             Debug.Log($"[PlayerEscapedAnimation] Started.");
             //TODO: add audio clip to play on caught and winning
+            audioSource.clip = escapeClip;
             yield return StartCoroutine(FadeElement(endScreen));
             QuitGame();
         }
@@ -148,6 +207,8 @@ namespace erezg.hauntedHouse.UI
         private IEnumerator FadeElement(VisualElement element){
             Debug.Log($"[FadeElement] Starting fade-in coroutine for element '{element.name}' with duration {fadeDuration} seconds.");
             float elapsed = 0f;
+            
+            audioSource.Play();
             while (elapsed < fadeDuration){
                 elapsed += Time.deltaTime;
                 element.style.opacity = Mathf.Clamp01(elapsed / fadeDuration);

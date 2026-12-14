@@ -9,6 +9,9 @@ namespace erezg.hauntedHouse
         public static event UnityAction AllowEndGame;
         public static event UnityAction FadeInComplete;
         public static event UnityAction FadeScreenReset;
+
+        public static event UnityAction ReplayLevel;
+        public static event UnityAction NextLevel;
         
         public static event UnityAction<string, string, Color> EnableDialogue;
         public static event UnityAction DisableDialogue;
@@ -35,6 +38,14 @@ namespace erezg.hauntedHouse
         public static void RaisePlayerEscaped(){
             Debug.Log("GameEvents: PlayerEscaped event raised.");
             PlayerEscaped?.Invoke();
+        }
+
+        public static void RaiseReplayLevel(){
+            ReplayLevel?.Invoke();
+        }
+
+        public static void RaiseNextLevel(){
+            NextLevel?.Invoke();
         }
 
         public static void RaiseFadeInComplete(){

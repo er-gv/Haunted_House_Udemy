@@ -1,0 +1,20 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Scripts/erezg/hauntedHouse/UI/LevelUI.uss?fileID=7433441132597879392&amp;guid=dff1898462fd4ed7ae9aeb8ab50b3386&amp;type=3#LevelUI"/>
+    <engine:VisualElement name="CaughtPanel" class="endgamePanel" style="display: none;">
+        <engine:VisualElement name="ButtonsRow" class="buttonsRow">
+            <engine:Button name="RestartButton" text="Replay" class="menuRegularButton"/>
+            <engine:Button name="ExitButton" text="Menu" class="menuRegularButton"/>
+        </engine:VisualElement>
+    </engine:VisualElement>
+    <engine:VisualElement name="WonPanel" class="endgamePanel" style="display: flex;">
+        <engine:VisualElement name="ButtonsRow" class="buttonsRow">
+            <engine:Button name="NextLevelButton" text="Next Level" class="menuRegularButton" style="align-content: center; width: 200px; height: 55px;"/>
+            <engine:Button name="RestartButton" text="Replay" class="menuRegularButton" style="width: 220px;"/>
+            <engine:Button name="ExitButton" text="Menu" class="menuRegularButton"/>
+        </engine:VisualElement>
+    </engine:VisualElement>
+    <engine:VisualElement name="DialogueContainer" class="dialogPanel" style="display: none;">
+        <engine:Label name="CharacterName" text="Charlie" class="dialogLine"/>
+        <engine:Label name="DialogueText" text="over the moon" class="dialogLine"/>
+    </engine:VisualElement>
+</engine:UXML>
