@@ -40,6 +40,7 @@ public class Dialogue : MonoBehaviour {
     private void Register(){
         Unregister(); // never double-register if Enter fires twice
         GameEvents.RaiseEnableDialogue(dialogueLines[dialogueIndex], characterName, characterNameColor);
+        dialogueIndex = (dialogueIndex + 1) % dialogueLines.Count;
         if (interactAction == null) return;
         interactAction.performed += OnInteract;
     }
@@ -56,7 +57,7 @@ public class Dialogue : MonoBehaviour {
         if(interactAction == null){
             Debug.LogError($"Dialogue on {name} could not find the Player/Interact input action.", this);
         }
-       
+        GameEvents.ReplayLevel += Reset;
 
     }
 
@@ -64,13 +65,17 @@ public class Dialogue : MonoBehaviour {
         //GameEvents.ShowDialogue -= OnShowDialogue;
         if (interactAction == null) return;
         interactAction.performed -= OnInteract;
-        //Unregister();
+        GameEvents.ReplayLevel -= Reset;
     }
 
     
     private void OnInteract(InputAction.CallbackContext context){
         GameEvents.RaiseShowDialogue(dialogueLines[dialogueIndex]);
         dialogueIndex = (dialogueIndex + 1) % dialogueLines.Count;
+    }
+
+    private void Reset(){
+        dialogueIndex = 0;
     }
 
     

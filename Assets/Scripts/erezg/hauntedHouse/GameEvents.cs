@@ -7,11 +7,12 @@ namespace erezg.hauntedHouse
         public static event UnityAction PlayerCaught;
         public static event UnityAction PlayerEscaped;
         public static event UnityAction AllowEndGame;
-        public static event UnityAction FadeInComplete;
-        public static event UnityAction FadeScreenReset;
-
+        
+        public static event UnityAction RespawnPlayer;
+        
         public static event UnityAction ReplayLevel;
         public static event UnityAction NextLevel;
+        public static event UnityAction QuitGame;
         
         public static event UnityAction<string, string, Color> EnableDialogue;
         public static event UnityAction DisableDialogue;
@@ -48,16 +49,16 @@ namespace erezg.hauntedHouse
             NextLevel?.Invoke();
         }
 
-        public static void RaiseFadeInComplete(){
-            Debug.Log("GameEvents: FadeInComplete event raised.");
-            FadeInComplete?.Invoke();
+        public static void RaiseQuitGame(){
+            QuitGame?.Invoke();
         }
 
-        public static void RaiseFadeScreenReset(){
-            Debug.Log("GameEvents: FadeScreenReset event raised.");
-            FadeScreenReset?.Invoke();
+        public static void RaiseRespawnPlayer(){
+            Debug.Log("GameEvents: RespawnPlayer event raised.");
+            RespawnPlayer?.Invoke();
         }
 
+        
         public static void RaiseEnableDialogue(string initialLine = "Invalid dialogue line", string speakerName = "Invalid Speaker Name", Color textColor = default){
             EnableDialogue?.Invoke(initialLine, speakerName, textColor);
         }

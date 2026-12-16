@@ -1,21 +1,97 @@
-#DialogueContainer{
-    position: absolute; 
+
+.menuRegularButton {
+    height: 55px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+    -unity-font-style: bold;
+    background-image: url("project://database/Assets/_3DStealthGame/Art/Textures/UI/UIButton.png?fileID=2800000&guid=3921483cfbad6404dbef99bc420bfa15&type=3#UIButton");
+    -unity-font-definition: url("project://database/Assets/_3DStealthGame/Art/Fonts/Underdog-Regular.ttf?fileID=12800000&guid=631c4d05de2994134bae4af150a31b9f&type=3#Underdog-Regular");
+    background-color: rgba(255, 255, 255, 0);
+    -unity-text-align: middle-center;
+    justify-content: flex-start;
+    align-content: center;
+    align-self: center;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}
+
+.menuRegularButton:hover {
+    transition-duration: 0.1s;
+    scale: 1.05 1.05;
+}
+
+
+
+.endgamePanel {
+    flex-grow: 1;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgb(0, 0, 0);
+    opacity: 1;
     display: none;
-    left: 17px; 
-    right: 18px; 
-    bottom: 24px; 
-    padding: 16px; 
-    background-color: rgba(144, 238, 144, 0.176); 
-    border-radius: 8px; 
-    color: rgb(46, 139, 87); 
-    border-color: rgb(34, 139, 34); 
-    border-top-left-radius: 3px; 
-    border-top-right-radius: 3px; 
-    border-bottom-right-radius: 3px; 
-    border-bottom-left-radius: 3px; 
-    border-top-width: 3px; 
-    border-right-width: 3px; 
-    border-bottom-width: 3px; 
+}
+
+#ButtonsRow{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100px;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+
+
+#CaughtPanel {
+    background-image: url("project://database/Assets/Scripts/erezg/hauntedHouse/UI/Images/CaughtScreen.png");
+}
+
+#WonPanel {
+    background-image: url("project://database/Assets/Scripts/erezg/hauntedHouse/UI/Images/WonScreen.png");
+}
+
+.ReplayButton {
+    width: 220px;
+    color: rgb(111, 44, 44);
+    justify-content: flex-start;
+}
+
+.ExitLevel {
+    width: 200px;
+    color: rgb(111, 44, 44);
+    justify-content: flex-start;
+}
+
+#NextLevelButton {
+    width: 200px;
+    color: rgb(111, 44, 44);
+    justify-content: flex-start;
+    align-content: center;
+}
+
+#DialogueContainer{
+    position: absolute;
+    display: none;
+    left: 17px;
+    right: 18px;
+    bottom: 24px;
+    padding: 16px;
+    background-color: rgba(144, 238, 144, 0.176);
+    border-radius: 8px;
+    color: rgb(46, 139, 87);
+    border-color: rgb(34, 139, 34);
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+    border-bottom-left-radius: 3px;
+    border-top-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 3px;
     border-left-width: 3px;
 }
 
@@ -33,87 +109,6 @@
 #DialogueText {
     font-size: 20px;
     white-space: normal;
-    color: rgb(173, 255, 47); 
+    color: rgb(173, 255, 47);
     -unity-text-align: middle-left;
-}
-
-
-#ButtonsRow{
-    position: absolute; 
-    bottom: 0; 
-    left: 0; 
-    right: 0; 
-    height: 100px; 
-    flex-direction: row; 
-    justify-content: space-evenly;
-}
-.menuRegularButton {
-    -unity-font-style: bold;
-    background-image: url("project://database/Assets/_3DStealthGame/Art/Textures/UI/UIButton.png?fileID=2800000&guid=3921483cfbad6404dbef99bc420bfa15&type=3#UIButton");
-    -unity-font-definition: url("project://database/Assets/_3DStealthGame/Art/Fonts/Underdog-Regular.ttf?fileID=12800000&guid=631c4d05de2994134bae4af150a31b9f&type=3#Underdog-Regular");
-    background-color: rgba(255, 255, 255, 0);
-    -unity-text-align: middle-center;
-    align-self: center;
-    border-top-width: 0;
-    border-right-width: 0;
-    border-bottom-width: 0;
-    border-left-width: 0;
-}
-
-.menuRegularButton:hover {
-    width: auto;
-    height: auto;
-    transition-duration: 0.1s;
-    scale: 1.05 1.05;
-}
-
-
-
-.endgamePanel {
-    flex-grow: 1; 
-    top: 0; 
-    left: 0; 
-    right: 0; 
-    bottom: 0; 
-    background-color: rgb(0, 0, 0); 
-    opacity: 1; 
-    display: flex;
-}
-
-#CaughtPanel {
-    background-image: url("project://database/Assets/Scripts/erezg/hauntedHouse/UI/Images/CaughtScreen.png"); 
-}
-
-#WonPanel {
-    background-image: url("project://database/Assets/Scripts/erezg/hauntedHouse/UI/Images/WonScreen.png"); 
-}
-
-#RestartButton {
-    width: 200px;
-    margin-top: 12px;
-    margin-bottom: 12px;
-    height: 55px;
-    font-size: 20px;
-    color: rgb(111, 44, 44);
-    justify-content: flex-start;
-}
-
-#ExitButton {
-    width: 200px;
-    margin-top: 12px;
-    margin-bottom: 12px;
-    height: 55px;
-    font-size: 20px;
-    color: rgb(111, 44, 44);
-    justify-content: flex-start;
-}
-
-#NextLevelButton {
-    width: 200px;
-    margin-top: 12px;
-    margin-bottom: 12px;
-    height: 55px;
-    font-size: 20px;
-    color: rgb(111, 44, 44);
-    justify-content: flex-start;
 }

@@ -35,47 +35,46 @@ namespace erezg.hauntedHouse.Player
        private void OnEnable(){
             GameEvents.PlayerCaught += OnPlayerCaught;
             GameEvents.PlayerEscaped += OnPlayerEscaped;
-            GameEvents.FadeInComplete += OnFadeInComplete;
-            GameEvents.FadeScreenReset += OnFadeScreenReset;
+            GameEvents.RespawnPlayer += OnRespawnPlayer;
+            GameEvents.ReplayLevel += Restart;
         }
 
         private void OnDisable(){
             GameEvents.PlayerCaught -= OnPlayerCaught;
             GameEvents.PlayerEscaped -= OnPlayerEscaped;
-            GameEvents.FadeInComplete -= OnFadeInComplete;
-            GameEvents.FadeScreenReset -= OnFadeScreenReset;
+            GameEvents.RespawnPlayer -= OnRespawnPlayer;
+            GameEvents.ReplayLevel -= Restart;
         }
 
         private void OnControllerColliderHit(ControllerColliderHit hit){
             hit.gameObject.SendMessage(playerCollisionMessage, SendMessageOptions.DontRequireReceiver);
         }
 
-        private void OnFadeScreenReset(){
-            characterController.enabled = true;
-        }
-
+        
         private void OnPlayerCaught(){
             behaviorInputReader.enabled = false;
-            //characterController.enabled = false;
         }
 
         private void OnPlayerEscaped(){
             behaviorInputReader.enabled = false;
-            characterController.enabled = false;
         }   
-        private void OnFadeInComplete(){
+        
+        private void OnRespawnPlayer(){
             // CharacterController overrides direct transform writes while enabled, so disable it around the move.
             bool wasEnabled = characterController.enabled;
             characterController.enabled = false;
             transform.position = playerSpawnPosition;
             //cinemachineFollow.
             characterController.enabled = wasEnabled;
+            
         }
 
         public void Restart(){
+            characterController.enabled = false;
+            gameObject.transform.position = playerSpawnPosition;
             behaviorInputReader.enabled = true;
             characterController.enabled = true;
-            gameObject.transform.position = playerSpawnPosition;
+            
         }
     }
 }

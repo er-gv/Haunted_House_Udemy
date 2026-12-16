@@ -1171,7 +1171,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::erezg.hauntedHouse.UI.Main
   fadeDuration: 1
   waitTime: 2
-  audioSource: {fileID: 0}
 --- !u!82 &1133742076
 AudioSource:
   m_ObjectHideFlags: 0
@@ -1269,125 +1268,6 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
---- !u!1001 &1192556083
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 1.1792929
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1.41925
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 8.1272
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 6.059
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -2.265
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -7511558181221131132, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: -1065808328894811882, guid: e0be7a03c623c3949b1454f247356136, type: 3}
-    - target: {fileID: 919132149155446097, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-      propertyPath: m_Name
-      value: SpiderDoor
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1192556086}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1192556085}
-  m_SourcePrefab: {fileID: 100100000, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
---- !u!1 &1192556084 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 3982c39796276af43b992b29e140e7a7, type: 3}
-  m_PrefabInstance: {fileID: 1192556083}
-  m_PrefabAsset: {fileID: 0}
---- !u!65 &1192556085
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1192556084}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1.3148218, y: 1.8427, z: 0.15520418}
-  m_Center: {x: 0.003688961, y: 0.92855, z: 0.1795021}
---- !u!114 &1192556086
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1192556084}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7b455d076c575d244b1f0f8c2ede5137, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::erezg.hauntedHouse.Puzzle.Door
-  keyData: {fileID: 11400000, guid: fa9393d0d7f26e642ac947c57b2af2eb, type: 2}
-  hinge: {fileID: 0}
 --- !u!1001 &1194484416
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1769,7 +1649,7 @@ Transform:
   m_GameObject: {fileID: 1420328106}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.107, y: 1.181, z: 0.767}
+  m_LocalPosition: {x: -0.11, y: 1.181, z: 3.56}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -2182,27 +2062,27 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: e1078386694c0034ba912a5c61bb26b1, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.7
+      value: 0.3
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e1078386694c0034ba912a5c61bb26b1, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.2
+      value: 0.3
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e1078386694c0034ba912a5c61bb26b1, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.7
+      value: 0.3
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e1078386694c0034ba912a5c61bb26b1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 9.1
+      value: 7.384
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e1078386694c0034ba912a5c61bb26b1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 6.404
+      value: 6.891
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e1078386694c0034ba912a5c61bb26b1, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -5.83
+      value: -6.734
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e1078386694c0034ba912a5c61bb26b1, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2232,6 +2112,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: e1078386694c0034ba912a5c61bb26b1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: -1065808328894811882, guid: e0be7a03c623c3949b1454f247356136, type: 3}
     - target: {fileID: 919132149155446097, guid: e1078386694c0034ba912a5c61bb26b1, type: 3}
       propertyPath: m_Name
       value: SpiderKey2
@@ -2246,6 +2130,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e1078386694c0034ba912a5c61bb26b1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2103447021}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e1078386694c0034ba912a5c61bb26b1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2103447023}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e1078386694c0034ba912a5c61bb26b1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2103447022}
   m_SourcePrefab: {fileID: 100100000, guid: e1078386694c0034ba912a5c61bb26b1, type: 3}
 --- !u!1 &2103447016 stripped
 GameObject:
@@ -2286,6 +2176,68 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 0.19999997, z: 1.9999996}
   m_Center: {x: -0.5, y: 0, z: 0.9999998}
+--- !u!114 &2103447022
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2103447016}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d8d839660b418e4a8d788d84b3efa68, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::erezg.hauntedHouse.Enemies.Spin
+  rotationSpeed: 90
+  rotationAxis: {x: 1, y: 1, z: 1}
+--- !u!114 &2103447023
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2103447016}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7829e052796bb5428f574db046ca5a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::erezg.hauntedHouse.Enemies.YHover
+  minDelta: 1
+  maxDelta: 2.5
+  hoverSpeed: 1
+  easingCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.5
+      value: 0.2929
+      inSlope: 1.1107
+      outSlope: 1.1107
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 1.5708
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1001 &2109109989
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2641,7 +2593,6 @@ SceneRoots:
   - {fileID: 580934269}
   - {fileID: 1343139525}
   - {fileID: 2103447015}
-  - {fileID: 1192556083}
   - {fileID: 1730632728}
   - {fileID: 1801141161}
   - {fileID: 1194484416}

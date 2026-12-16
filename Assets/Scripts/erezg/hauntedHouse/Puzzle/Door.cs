@@ -24,10 +24,12 @@ public class Door : MonoBehaviour {
 
     private void OnEnable(){
         GameEvents.UnlockDoor += OnUnlockDoor;
+        GameEvents.ReplayLevel += Reset;
     }
 
     private void OnDisable(){
         GameEvents.UnlockDoor -= OnUnlockDoor;
+        GameEvents.ReplayLevel -= Reset;
     }
 
     private void OnUnlockDoor(KeySO unlockedWith){
@@ -43,5 +45,13 @@ public class Door : MonoBehaviour {
         if (!unlocked) return;
         doorRenderer.enabled = false;
         doorCollider.enabled = false;
+    }
+
+    private void Reset() {
+        unlocked = false;
+        doorRenderer.enabled = true;
+        doorCollider.enabled = true;
+        Transform pivot = hinge != null ? hinge : transform;
+        pivot.Rotate(0f, 0f, 0f);
     }
 }}

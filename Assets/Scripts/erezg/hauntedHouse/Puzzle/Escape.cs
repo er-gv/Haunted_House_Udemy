@@ -13,12 +13,15 @@ public class Escape : MonoBehaviour {
 
     private void OnEnable(){
         GameEvents.AllowEndGame += OnAllowEndGame;
+        GameEvents.ReplayLevel += Reset;
     }
 
     private void OnDisable(){
         GameEvents.AllowEndGame -= OnAllowEndGame;
+        GameEvents.ReplayLevel -= Reset;
     }
 
+    private void Reset() => didTalkedToNPC = false;
     private void OnAllowEndGame(){
         didTalkedToNPC = true;
     }

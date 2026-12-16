@@ -10,14 +10,14 @@ namespace erezg.hauntedHouse.Player
 
         private void Awake(){
             // Subscribed here, not in OnEnable, so the reset still arrives while this component is disabled.
-            GameEvents.FadeScreenReset += OnFadeScreenReset;
+            GameEvents.RespawnPlayer += OnRespawnPlayer;
         }
 
         private void OnDestroy(){
-            GameEvents.FadeScreenReset -= OnFadeScreenReset;
+            GameEvents.RespawnPlayer -= OnRespawnPlayer;
         }
 
-        private void OnFadeScreenReset(){
+        private void OnRespawnPlayer(){
             if(moveAction == null) return;
             // Remove first so the move callbacks are never registered twice.
             moveAction.performed -= OnMovePerformed;
